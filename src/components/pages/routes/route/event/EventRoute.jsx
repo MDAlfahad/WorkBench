@@ -14,7 +14,7 @@ export default function EventRoute() {
         <div>
           
 
-          not making this page something reasion.
+          not making this page something reasion.this is just changing
         </div>
         </div>
         

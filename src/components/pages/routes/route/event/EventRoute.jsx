@@ -18,7 +18,7 @@ export default function EventRoute() {
         </div>
         </div>
         <div>
-          sfkjhsf akdjfhakdf safhhhhhhhh
+          
         </div>
       </div>
     </div>

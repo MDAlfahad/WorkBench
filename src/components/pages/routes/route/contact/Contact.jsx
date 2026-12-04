@@ -5,6 +5,7 @@ const Contact = () => {
     <div>
       <div>
         <h1>Contact us</h1>
+        <p>contact us while sharing your experince</p>
       </div>
     </div>
   )
